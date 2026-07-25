@@ -15,4 +15,5 @@ override.tf.json
 *_override.tf.json
 
 # Terraform lock file (optional)
+.terraform.lock.hcl
 # .terraform.lock.hcl
